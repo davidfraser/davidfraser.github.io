@@ -28,4 +28,4 @@ Some more about me:
 * [Inconceivable R and D](https://www.inconceivable.co.za/), my company.
 * [My LinkedIn profile](https://www.linkedin.com/in/davidfrasergo/).
 * [frasergo.org](https://frasergo.org/), my personal website with blogs and longer form writing on various topics.
-* Follow me on [Bluesky](https://bsky.app/profile/davidfrasergo.bsky.social) or see my old posts on [Twitter/X](https://x.com/davidfrasergo).
+* Follow me on [Bluesky](https://bsky.app/profile/david.frasergo.org) or see my old posts on [Twitter/X](https://x.com/davidfrasergo).
